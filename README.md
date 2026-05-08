@@ -14,9 +14,9 @@
   <img src="https://img.shields.io/badge/Android-Supported-success?style=for-the-badge&logo=android">
   <img src="https://img.shields.io/badge/Firebase-Integrated-orange?style=for-the-badge&logo=firebase">
   <img src="https://img.shields.io/badge/minSdkVersion-16-blue?style=for-the-badge">
-  <img src="https://img.shields.io/github/stars/isairey/Firebase-Music-Streaming?style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/isairey/Firebase-Music-Streaming?style=for-the-badge">
-  <img src="https://img.shields.io/github/license/isairey/Firebase-Music-Streaming?style=for-the-badge">
+  <img src="https://img.shields.io/github/stars/isairey/AppMovilStreamingMusic?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/isairey/AppMovilStreamingMusic?style=for-the-badge">
+  <img src="https://img.shields.io/github/license/isairey/AppMovilStreamingMusic?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -45,9 +45,9 @@ Gracias a Firebase, el proyecto ofrece sincronización rápida, almacenamiento m
 
 <div align="center">
 
-<img src="https://github.com/Fut1le/Firebase-Music-Streaming/blob/main/images/1.jpg" width="30%"/>
-<img src="https://github.com/Fut1le/Firebase-Music-Streaming/blob/main/images/2.jpg" width="30%"/>
-<img src="https://github.com/Fut1le/Firebase-Music-Streaming/blob/main/images/3.jpg" width="30%"/>
+<img src="https://github.com/Fut1le/AppMovilStreamingMusic/blob/main/images/1.jpg" width="30%"/>
+<img src="https://github.com/Fut1le/AppMovilStreamingMusic/blob/main/images/2.jpg" width="30%"/>
+<img src="https://github.com/Fut1le/AppMovilStreamingMusic/blob/main/images/3.jpg" width="30%"/>
 
 </div>
 
@@ -141,8 +141,8 @@ Firebase-Music-Streaming/
 ## 1️⃣ Clonar el repositorio
 
 ```bash
-git clone https://github.com/isairey/Firebase-Music-Streaming.git
-cd Firebase-Music-Streaming
+git clone https://github.com/isairey/AppMovilStreamingMusic.git
+cd AppMovilStreamingMusic
 ```
 
 ---
